@@ -1,7 +1,7 @@
 [package]
 name = "viper-paired-anim"
 description = "Paired animation player & testing framework for GTA VI: align two peds, load anim dicts, play synced scripted animations, facial anims, freeze/collision locks, and custom dict/clip configuration."
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 license = "GPL-3.0-or-later"
 publish = false
@@ -13,8 +13,8 @@ name = "viper_paired_anim"
 crate-type = ["cdylib"]
 
 [dependencies]
-viper = { git = "https://github.com/viper-community/viper", rev = "9d713180032fe0e8c0526cc70cae094373c81bb5" }
-viper-rt = { git = "https://github.com/viper-community/viper", rev = "9d713180032fe0e8c0526cc70cae094373c81bb5" }
+viper = { git = "https://github.com/viper-community/viper", rev = "8711262fd0f5dbda36cbc002e8b427cdc264e93d" }
+viper-rt = { git = "https://github.com/viper-community/viper", rev = "8711262fd0f5dbda36cbc002e8b427cdc264e93d" }
 
 [profile.dev]
 panic = "abort"

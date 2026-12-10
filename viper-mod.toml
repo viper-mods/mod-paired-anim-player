@@ -1,0 +1,8 @@
+# What the VIper marketplace needs to know about this mod. The version is the one in Cargo.toml.
+id = "paired-anim-player"
+dll = "viper_paired_anim.dll"
+name = "Paired Anim Player"
+description = "Synced two-ped animation player & testing framework for GTA VI. Lock a partner ped, configure anim dict/clip names or 0x... JOAAT hashes in the launcher UI, align & freeze/uncollide both peds, and play synced scripted & facial animations (F11 menu)."
+license = "GPL-3.0-or-later"
+abi = 2
+ui = "viper_paired_anim.ui.html"
